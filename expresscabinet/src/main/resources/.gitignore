@@ -1,2 +1,2 @@
-application-*
-!application.yml
+application-dev.yaml
+application-release.yaml
