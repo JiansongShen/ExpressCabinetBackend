@@ -1,2 +1,2 @@
-application-*.yml
+application-*
 !application.yml
