@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: expresscabinet
+  profiles:
+    active: dev
+
